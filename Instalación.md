@@ -4,8 +4,8 @@
 
 ## Debian
 
-El instalador para este tipo de sistemas es [jsFrameworkInstall](https://github.com/jsmorales/jsFrameworkV2/blob/master/jsFrameworkInstallV2)
+El instalador para este tipo de sistemas es [jsFrameworkInstallV2](https://github.com/jsmorales/jsFrameworkV2/blob/master/jsFrameworkInstallV2)
 
 ## ArchLinux
 
-El instalador para este tipo de sistema es [jsFrameworkInstallArch](https://github.com/jsmorales/jsFrameworkV2/blob/master/jsFrameworkInstallArchV2)
+El instalador para este tipo de sistema es [jsFrameworkInstallArchV2](https://github.com/jsmorales/jsFrameworkV2/blob/master/jsFrameworkInstallArchV2)
